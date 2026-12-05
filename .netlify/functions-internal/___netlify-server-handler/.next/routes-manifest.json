@@ -1,0 +1,292 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/admin/orders/[orderId]",
+      "regex": "^/api/admin/orders/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPorderId": "nxtPorderId"
+      },
+      "namedRegex": "^/api/admin/orders/(?<nxtPorderId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/admin/products/[productId]",
+      "regex": "^/api/admin/products/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPproductId": "nxtPproductId"
+      },
+      "namedRegex": "^/api/admin/products/(?<nxtPproductId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/platform/features/[featureKey]",
+      "regex": "^/api/platform/features/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPfeatureKey": "nxtPfeatureKey"
+      },
+      "namedRegex": "^/api/platform/features/(?<nxtPfeatureKey>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/platform/plans/[planId]",
+      "regex": "^/api/platform/plans/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPplanId": "nxtPplanId"
+      },
+      "namedRegex": "^/api/platform/plans/(?<nxtPplanId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/platform/tenants/[tenantId]/plan",
+      "regex": "^/api/platform/tenants/([^/]+?)/plan(?:/)?$",
+      "routeKeys": {
+        "nxtPtenantId": "nxtPtenantId"
+      },
+      "namedRegex": "^/api/platform/tenants/(?<nxtPtenantId>[^/]+?)/plan(?:/)?$"
+    },
+    {
+      "page": "/api/platform/tenants/[tenantId]/status",
+      "regex": "^/api/platform/tenants/([^/]+?)/status(?:/)?$",
+      "routeKeys": {
+        "nxtPtenantId": "nxtPtenantId"
+      },
+      "namedRegex": "^/api/platform/tenants/(?<nxtPtenantId>[^/]+?)/status(?:/)?$"
+    },
+    {
+      "page": "/api/store/[tenantSlug]/customers/login",
+      "regex": "^/api/store/([^/]+?)/customers/login(?:/)?$",
+      "routeKeys": {
+        "nxtPtenantSlug": "nxtPtenantSlug"
+      },
+      "namedRegex": "^/api/store/(?<nxtPtenantSlug>[^/]+?)/customers/login(?:/)?$"
+    },
+    {
+      "page": "/api/store/[tenantSlug]/customers/logout",
+      "regex": "^/api/store/([^/]+?)/customers/logout(?:/)?$",
+      "routeKeys": {
+        "nxtPtenantSlug": "nxtPtenantSlug"
+      },
+      "namedRegex": "^/api/store/(?<nxtPtenantSlug>[^/]+?)/customers/logout(?:/)?$"
+    },
+    {
+      "page": "/api/store/[tenantSlug]/customers/me",
+      "regex": "^/api/store/([^/]+?)/customers/me(?:/)?$",
+      "routeKeys": {
+        "nxtPtenantSlug": "nxtPtenantSlug"
+      },
+      "namedRegex": "^/api/store/(?<nxtPtenantSlug>[^/]+?)/customers/me(?:/)?$"
+    },
+    {
+      "page": "/api/store/[tenantSlug]/customers/orders",
+      "regex": "^/api/store/([^/]+?)/customers/orders(?:/)?$",
+      "routeKeys": {
+        "nxtPtenantSlug": "nxtPtenantSlug"
+      },
+      "namedRegex": "^/api/store/(?<nxtPtenantSlug>[^/]+?)/customers/orders(?:/)?$"
+    },
+    {
+      "page": "/api/store/[tenantSlug]/customers/register",
+      "regex": "^/api/store/([^/]+?)/customers/register(?:/)?$",
+      "routeKeys": {
+        "nxtPtenantSlug": "nxtPtenantSlug"
+      },
+      "namedRegex": "^/api/store/(?<nxtPtenantSlug>[^/]+?)/customers/register(?:/)?$"
+    },
+    {
+      "page": "/api/store/[tenantSlug]/orders",
+      "regex": "^/api/store/([^/]+?)/orders(?:/)?$",
+      "routeKeys": {
+        "nxtPtenantSlug": "nxtPtenantSlug"
+      },
+      "namedRegex": "^/api/store/(?<nxtPtenantSlug>[^/]+?)/orders(?:/)?$"
+    },
+    {
+      "page": "/store/[tenantSlug]",
+      "regex": "^/store/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPtenantSlug": "nxtPtenantSlug"
+      },
+      "namedRegex": "^/store/(?<nxtPtenantSlug>[^/]+?)(?:/)?$",
+      "prefetchSegmentDataRoutes": [
+        {
+          "destination": "/store/[tenantSlug].segments/store/$d$tenantSlug$segment",
+          "source": "^/store/(?<nxtPtenantSlug>[^/]+?)\\.segments/store/\\$d\\$tenantSlug(?<segment>/__PAGE__\\.segment\\.rsc|\\.segment\\.rsc)(?:/)?$",
+          "routeKeys": {
+            "nxtPtenantSlug": "nxtPtenantSlug"
+          }
+        }
+      ]
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/account",
+      "regex": "^/account(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account(?:/)?$"
+    },
+    {
+      "page": "/admin",
+      "regex": "^/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin(?:/)?$"
+    },
+    {
+      "page": "/api/admin/auth",
+      "regex": "^/api/admin/auth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/auth(?:/)?$"
+    },
+    {
+      "page": "/api/admin/orders",
+      "regex": "^/api/admin/orders(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/orders(?:/)?$"
+    },
+    {
+      "page": "/api/admin/products",
+      "regex": "^/api/admin/products(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/products(?:/)?$"
+    },
+    {
+      "page": "/api/admin/settings",
+      "regex": "^/api/admin/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/settings(?:/)?$"
+    },
+    {
+      "page": "/api/admin/staff",
+      "regex": "^/api/admin/staff(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/staff(?:/)?$"
+    },
+    {
+      "page": "/api/health",
+      "regex": "^/api/health(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/health(?:/)?$"
+    },
+    {
+      "page": "/api/platform/auth",
+      "regex": "^/api/platform/auth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/platform/auth(?:/)?$"
+    },
+    {
+      "page": "/api/platform/plans",
+      "regex": "^/api/platform/plans(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/platform/plans(?:/)?$"
+    },
+    {
+      "page": "/api/platform/tenants",
+      "regex": "^/api/platform/tenants(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/platform/tenants(?:/)?$"
+    },
+    {
+      "page": "/api/register-owner",
+      "regex": "^/api/register\\-owner(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/register\\-owner(?:/)?$"
+    },
+    {
+      "page": "/cart",
+      "regex": "^/cart(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/cart(?:/)?$"
+    },
+    {
+      "page": "/checkout",
+      "regex": "^/checkout(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/checkout(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/platform",
+      "regex": "^/platform(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/platform(?:/)?$"
+    },
+    {
+      "page": "/register",
+      "regex": "^/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/register(?:/)?$"
+    },
+    {
+      "page": "/super-admin",
+      "regex": "^/super\\-admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/super\\-admin(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": true,
+    "dynamicRSCPrerender": true
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  },
+  "ppr": {
+    "chain": {
+      "headers": {
+        "next-resume": "1"
+      }
+    }
+  }
+}

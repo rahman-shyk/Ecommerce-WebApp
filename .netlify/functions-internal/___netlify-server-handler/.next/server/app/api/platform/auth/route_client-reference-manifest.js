@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/platform/auth/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"D:\\University-Stuff\\Web-Tech\\E-commerce App\\app\\api\\platform\\auth\\route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};
